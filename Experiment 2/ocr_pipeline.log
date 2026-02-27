@@ -1,0 +1,26 @@
+2025-12-25 14:21:51,659 | INFO | OCR_PIPELINE | Loading spaCy model...
+2025-12-25 14:21:52,715 | INFO | OCR_PIPELINE | Starting OCR extraction pipeline
+2025-12-25 14:21:52,715 | INFO | OCR_PIPELINE | Reading input file: /home/cair3/Gaurav/Data Extraction experiment/ocr.txt
+2025-12-25 14:21:52,715 | INFO | OCR_PIPELINE | Extracting pages from raw text
+2025-12-25 14:21:52,734 | INFO | OCR_PIPELINE | Pages detected: 500
+2025-12-25 14:21:52,751 | INFO | OCR_PIPELINE | Splitting pages into sentences
+2025-12-25 14:22:17,715 | INFO | OCR_PIPELINE | Total sentences created: 9330
+2025-12-25 14:22:17,715 | INFO | OCR_PIPELINE | Creating chunks (size=10, overlap=3)
+2025-12-25 14:22:17,718 | INFO | OCR_PIPELINE | Total chunks created: 1333
+2025-12-25 14:22:52,562 | INFO | OCR_PIPELINE | Excel written: ocr_chunk_output.xlsx
+2025-12-25 14:22:52,583 | INFO | OCR_PIPELINE | Chunk validation CSV written: ocr_chunks_validate.csv
+2025-12-25 14:22:52,583 | INFO | OCR_PIPELINE | Pipeline completed successfully
+2025-12-25 14:27:28,533 | INFO | OCR_PIPELINE | Loading spaCy model...
+2025-12-25 14:27:29,626 | INFO | OCR_PIPELINE | Starting OCR extraction pipeline
+2025-12-25 14:27:29,626 | INFO | OCR_PIPELINE | Reading input file: /home/cair3/Gaurav/Data Extraction experiment/ocr.txt
+2025-12-25 14:27:29,627 | INFO | OCR_PIPELINE | Extracting pages from raw text
+2025-12-25 14:27:29,645 | INFO | OCR_PIPELINE | Pages detected: 500
+2025-12-25 14:27:29,662 | INFO | OCR_PIPELINE | Pages detected: 500
+2025-12-25 14:27:29,662 | INFO | OCR_PIPELINE | Pages kept after filtering: 476
+2025-12-25 14:27:29,662 | INFO | OCR_PIPELINE | Splitting pages into sentences
+2025-12-25 14:27:54,256 | INFO | OCR_PIPELINE | Total sentences created: 9163
+2025-12-25 14:27:54,256 | INFO | OCR_PIPELINE | Creating chunks (size=10, overlap=3)
+2025-12-25 14:27:54,258 | INFO | OCR_PIPELINE | Total chunks created: 1309
+2025-12-25 14:28:28,505 | INFO | OCR_PIPELINE | Excel written: ocr_chunk_output.xlsx
+2025-12-25 14:28:28,519 | INFO | OCR_PIPELINE | Chunk validation CSV written: ocr_chunks_validate.csv
+2025-12-25 14:28:28,519 | INFO | OCR_PIPELINE | Pipeline completed successfully

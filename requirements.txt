@@ -1,0 +1,30 @@
+# requirements.txt for Historical Event Extraction Pipeline
+
+pandas
+numpy
+regex
+python-dateutil
+unidecode
+tqdm
+
+# NLP frameworks
+spacy
+spacy-transformers
+stanza
+
+# Coreference
+coreferee
+spacy-coref
+
+# Pytorch + Transformers
+torch
+transformers
+sentencepiece
+sentence-transformers
+
+# HeidelTime wrapper
+py_heideltime
+
+# Optional event extraction tools (DyGIE++ / OneIE require manual install)
+allennlp==1.0.0
+allennlp-models==1.0.0

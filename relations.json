@@ -1,0 +1,28 @@
+{"head": "National Delhi", "type": "located in the administrative territorial entity", "tail": "Delhi", "chunk_id": 0, "page_number": "2", "source_url": "The_Great_Mutiny/page#2"}
+{"head": "Lucknow", "type": "twinned administrative body", "tail": "Agra", "chunk_id": 1, "page_number": "2", "source_url": "The_Great_Mutiny/page#2"}
+{"head": "Agra", "type": "twinned administrative body", "tail": "Lucknow", "chunk_id": 1, "page_number": "2", "source_url": "The_Great_Mutiny/page#2"}
+{"head": "Charles I", "type": "father", "tail": "King Edward VII", "chunk_id": 2, "page_number": "2", "source_url": "The_Great_Mutiny/page#2"}
+{"head": "Charles Dickens", "type": "father", "tail": "Charles I", "chunk_id": 3, "page_number": "4", "source_url": "The_Great_Mutiny/page#4"}
+{"head": "Siege of Lucknow", "type": "location", "tail": "Lucknow", "chunk_id": 4, "page_number": "9", "source_url": "The_Great_Mutiny/page#9"}
+{"head": "Sir Henry Havelock", "type": "military rank", "tail": "Major-General", "chunk_id": 5, "page_number": "11", "source_url": "The_Great_Mutiny/page#11"}
+{"head": "Chattar Manzil", "type": "located in the administrative territorial entity", "tail": "Lucknow", "chunk_id": 6, "page_number": "12", "source_url": "The_Great_Mutiny/page#12"}
+{"head": "Indian uprising of 1857", "type": "point in time", "tail": "1857", "chunk_id": 7, "page_number": "13", "source_url": "The_Great_Mutiny/page#13"}
+{"head": "National Archives of India", "type": "located in the administrative territorial entity", "tail": "Delhi", "chunk_id": 8, "page_number": "13", "source_url": "The_Great_Mutiny/page#13"}
+{"head": "Centre of South Asian Studies", "type": "part of", "tail": "University of Cambridge", "chunk_id": 9, "page_number": "13", "source_url": "The_Great_Mutiny/page#13"}
+{"head": "The Staffordshire Regiment", "type": "location", "tail": "Winchester", "chunk_id": 10, "page_number": "14", "source_url": "The_Great_Mutiny/page#14"}
+{"head": "Queen Victoria", "type": "spouse", "tail": "Prince Consort", "chunk_id": 11, "page_number": "14", "source_url": "The_Great_Mutiny/page#14"}
+{"head": "Prince Consort", "type": "spouse", "tail": "Queen Victoria", "chunk_id": 11, "page_number": "14", "source_url": "The_Great_Mutiny/page#14"}
+{"head": "George Clowes", "type": "military rank", "tail": "Major-General", "chunk_id": 12, "page_number": "14", "source_url": "The_Great_Mutiny/page#14"}
+{"head": "John Gordon", "type": "father", "tail": "Ralph Assheton Nowell", "chunk_id": 13, "page_number": "15", "source_url": "The_Great_Mutiny/page#15"}
+{"head": "Richard Barter", "type": "military rank", "tail": "Major-General", "chunk_id": 14, "page_number": "15", "source_url": "The_Great_Mutiny/page#15"}
+{"head": "Henry Hamer Stansfield", "type": "military rank", "tail": "Major-General", "chunk_id": 15, "page_number": "15", "source_url": "The_Great_Mutiny/page#15"}
+{"head": "John Ouvry", "type": "military rank", "tail": "Lieutenant-Colonel", "chunk_id": 16, "page_number": "16", "source_url": "The_Great_Mutiny/page#16"}
+{"head": "John Colchester", "type": "military rank", "tail": "Lieutenant-Colonel", "chunk_id": 17, "page_number": "16", "source_url": "The_Great_Mutiny/page#16"}
+{"head": "Robin Macworth-Young", "type": "position held", "tail": "Queen's Librarian", "chunk_id": 18, "page_number": "16", "source_url": "The_Great_Mutiny/page#16"}
+{"head": "Dr James Maclean", "type": "employer", "tail": "University of Edinburgh", "chunk_id": 19, "page_number": "17", "source_url": "The_Great_Mutiny/page#17"}
+{"head": "Calcutta", "type": "country", "tail": "India", "chunk_id": 20, "page_number": "18", "source_url": "The_Great_Mutiny/page#18"}
+{"head": "Akbar", "type": "child", "tail": "Jahangir", "chunk_id": 21, "page_number": "19", "source_url": "The_Great_Mutiny/page#19"}
+{"head": "Jahangir", "type": "father", "tail": "Akbar", "chunk_id": 21, "page_number": "19", "source_url": "The_Great_Mutiny/page#19"}
+{"head": "Aurangzeb", "type": "date of death", "tail": "1707", "chunk_id": 22, "page_number": "19", "source_url": "The_Great_Mutiny/page#19"}
+{"head": "Warren Hastings", "type": "position held", "tail": "Governor-General of Bengal", "chunk_id": 23, "page_number": "21", "source_url": "The_Great_Mutiny/page#21"}
+{"head": "India Act", "type": "publication date", "tail": "1784", "chunk_id": 24, "page_number": "21", "source_url": "The_Great_Mutiny/page#21"}
